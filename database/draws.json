@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2026-12-06T23:00:12.685Z",
+  "lastUpdated": "2026-12-07T21:13:07.520Z",
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "totalDraws": 457,
+  "totalDraws": 458,
   "draws": [
+    {
+      "round_number": 457,
+      "draw_date": "2026-12-07",
+      "round_type": "Program-specific",
+      "invitations_issued": 717,
+      "crs_score": 688,
+      "program_category": "PNP",
+      "notes": "Provincial Nominee Program",
+      "data_source": "ircc_api"
+    },
     {
       "round_number": 456,
       "draw_date": "2026-11-26",
