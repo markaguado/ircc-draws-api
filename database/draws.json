@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T07:49:34.856Z",
+  "lastUpdated": "2026-12-16T18:32:49.797Z",
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "totalDraws": 460,
+  "totalDraws": 461,
   "draws": [
+    {
+      "round_number": 460,
+      "draw_date": "2026-12-16",
+      "round_type": "Category-based",
+      "invitations_issued": 3000,
+      "crs_score": 424,
+      "program_category": "French-language",
+      "notes": "French-Language proficiency 2026-Version 2",
+      "data_source": "ircc_api"
+    },
     {
       "round_number": 459,
       "draw_date": "2026-12-14",
