@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T14:45:46.485Z",
+  "lastUpdated": "2026-12-17T18:08:08.451Z",
   "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
-  "totalDraws": 461,
+  "totalDraws": 462,
   "draws": [
+    {
+      "round_number": 461,
+      "draw_date": "2026-12-17",
+      "round_type": "General",
+      "invitations_issued": 500,
+      "crs_score": 518,
+      "program_category": null,
+      "notes": "Researchers with Canadian Work Experience, 2026-Version 2",
+      "data_source": "ircc_api"
+    },
     {
       "round_number": 460,
       "draw_date": "2026-12-16",
